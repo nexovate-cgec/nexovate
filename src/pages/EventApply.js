@@ -777,12 +777,12 @@ const EventApply = () => {
 
                 <div className="mt-5">
                   <Button
+                  disabled
                     type="submit"
-                    disabled={loading}
                     className="w-100 py-3 fw-bold rounded-3 border-0 d-flex align-items-center justify-content-center gap-2"
                     style={{ backgroundColor: primaryAccent, color: "#ffffff", fontSize: "1.05rem", boxShadow: "0 6px 20px rgba(189, 159, 103, 0.35)" }}
                   >
-                    {loading ? "Submitting Registration & Uploading..." : <><SendFill size={16} /> Complete Registration</>}
+                    {loading ? "Submitting Registration & Uploading..." : <><SendFill size={16} /> E-Summit Over</>}
                   </Button>
                 </div>
               </Form>
